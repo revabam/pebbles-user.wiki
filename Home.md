@@ -18,4 +18,4 @@ Checks if the user object in the request body relates to a user object in the da
 ***
 
 ## Entity Relationship Diagram
-https://docs.google.com/drawings/d/1L0q63fTDfqmgZ9hm2gi8ipjwXr9XavHIdW1Q0LTG51g/edit
+![BatchERD](https://docs.google.com/drawings/d/1L0q63fTDfqmgZ9hm2gi8ipjwXr9XavHIdW1Q0LTG51g/edit)
