@@ -18,4 +18,4 @@ Checks if the user object in the request body relates to a user object in the da
 ***
 
 ## Entity Relationship Diagram
-![bam_user](https://docs.google.com/drawings/d/1L0q63fTDfqmgZ9hm2gi8ipjwXr9XavHIdW1Q0LTG51g)
+![bam_user](https://docs.google.com/drawings/d/e/2PACX-1vSCIP4T1dpz3bTI1yEV39P4meWfUgJo9vqNgjLgfTK2OfJ17Rg11agMLot8KgIPVG8afw46KjEH57V-/pub?w=960&h=720)
